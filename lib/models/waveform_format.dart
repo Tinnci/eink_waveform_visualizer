@@ -1,9 +1,5 @@
 /// Waveform file format types
-enum WaveformFormat {
-  pvi,
-  rkf,
-  unknown,
-}
+enum WaveformFormat { pvi, rkf, unknown }
 
 /// E-Ink refresh mode types (from EPD LUT header)
 enum WaveformMode {
