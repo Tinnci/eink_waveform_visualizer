@@ -58,5 +58,5 @@ flutter run -d windows
 ## 🤝 贡献说明
 如果你发现了新的波形变体（如新的 PVI 版本或特殊的 RKF 压缩算法），欢迎提交 Issue 或 PR。
 
-## 📄 开源协议
-本程序采用 **MIT** 协议开源。
+## 📄 许可证
+本程序采用 **[MIT + No Capture License (MITNC-1.1)](LICENSE)** 协议发布。
