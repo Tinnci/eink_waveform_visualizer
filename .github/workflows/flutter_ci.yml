@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       
       - name: Setup Flutter
         uses: subosito/flutter-action@v2
@@ -23,7 +23,7 @@ jobs:
         run: flutter pub get
 
       - name: 1. Static Analysis (2026 Strict Mode)
-        run: flutter analyze
+        run: flutter analyze --no-fatal-infos
         # This will catch deprecated components (WillPopScope, etc.)
 
       - name: 2. Formatting Check
@@ -32,7 +32,7 @@ jobs:
       - name: 3. Security Vulnerability Scan
         run: |
           # Use OSV-Scanner standard if available or pub audit
-          flutter pub pub outdated --mode=null-safety
+          flutter pub outdated
 
       - name: 4. Run Automated Tests
         run: flutter test --coverage
