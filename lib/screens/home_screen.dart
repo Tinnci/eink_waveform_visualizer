@@ -611,7 +611,7 @@ class _AboutDialog extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 8),
-              _buildLinkRow(Icons.description, 'License', 'MIT License'),
+              _buildLinkRow(Icons.description, 'License', 'MITNC-1.1'),
               const SizedBox(height: 6),
               _buildLinkRow(
                 Icons.code,
